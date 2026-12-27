@@ -24,7 +24,7 @@ export const CONFIG = {
 
   // WhatsApp international number: digits only, no "+", spaces, or brackets.
   // Leave blank and all WhatsApp CTAs stay hidden; no business number is invented.
-  WHATSAPP_NUMBER: clean(env.VITE_WHATSAPP_NUMBER ?? '971558311047'),
+  WHATSAPP_NUMBER: clean(env.VITE_WHATSAPP_NUMBER ?? ''),
 
   // true = validate locally and show a demo confirmation; nothing is sent.
   // false = send to N8N_WEBHOOK_URL when a valid URL is configured.
